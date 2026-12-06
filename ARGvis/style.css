@@ -1,0 +1,303 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+    padding: 20px;
+    font-family: "Courier New", Courier, monospace;
+    color: red;
+}
+
+#menuImg {
+    position: absolute;
+    right: 600px;
+    top: 700px;
+    width: 300px;
+    height: 400px
+}
+
+/* Titles */
+
+#title,
+#optionsTitle {
+    color: red;
+    text-align: center;
+    letter-spacing: 6px;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+#introductionTitle {
+    text-align: center;
+}
+
+/* Menu */
+
+#Menu {
+    color: red;
+    display: block;
+}
+
+#optionsPanel {
+    display: none;
+    text-align: center;
+}
+
+
+/* Options */
+
+.menu-options {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 10px 15px;
+    font-size: 20px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+
+.option:hover {
+    cursor: pointer;
+    background-color: rgba(88, 1, 1, 0.5);
+}
+
+#panel1 {
+    display: none;
+    text-align: center;
+}
+
+#panel1Btn {
+    color: red;
+    background-color: black;
+    border: 1px solid rgb(65, 4, 4);
+    display: flex;
+    margin-left: 370px;
+    margin-top: 100px;
+    padding: 10px 20px
+}
+
+#panel1Btn:hover {
+    background-color: rgb(255, 0, 0);
+    color: black;
+    transition: 0.2s;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+#panel2 {
+    text-align: center;
+    display: none;
+}
+
+#systemLog {
+    color: red;
+}
+
+
+
+.normal-box {
+    width: min(95%, 1000px);
+    min-height: 480px;
+
+    margin: 0 auto;
+    padding: 40px;
+
+    border: 5px solid red;
+    border-radius: 0px;
+
+    color: red;
+    text-align: left;
+}
+
+
+.normal-box2 {
+    width: min(95%, 1000px);
+    height: 1px;
+
+    margin: 0 auto;
+    padding: 40px;
+
+    border: 5px solid red;
+    border-radius: 0px;
+
+    color: red;
+    text-align: left;
+}
+
+
+#panel2Title {
+    color: red;
+    text-align: center;
+    letter-spacing: 6px;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.fileRow {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+#panel2Btn {
+    margin-top: -3px;
+    background-color: black;
+    color: red;
+    border: 1px solid;
+}
+
+#panel2Btn:hover {
+    transition: 0.2s;
+    transform: scale(1.2);
+    background-color: rgb(255, 0, 0);
+    color: black;
+    cursor: pointer;
+}
+
+.fileRow2 {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+#scanBtn {
+    margin-top: -3px;
+    background-color: black;
+    color: red;
+    border: 1px solid;
+}
+
+#scanBtn:hover {
+    transition: 0.2s;
+    transform: scale(1.2);
+    background-color: rgb(255, 0, 0);
+    color: black;
+    cursor: pointer;
+}
+
+
+#scanned {
+    display: none;
+}
+
+/* Panel 3 */
+
+#panel3 {
+    text-align: center;
+    display: none;
+}
+
+/* */
+
+#panel3 .normal-box {
+    display: block; 
+}
+
+#panel3Btn {
+    display: block;
+    width: 150px;
+    height: 50px;
+    margin-left: 385px;
+    margin-top: 40px;
+    border: 1px solid;
+    border-color: rgb(255, 0, 0);
+    background-color: black;
+    color: red;
+}
+
+#panel3Btn:hover {
+    transition: 0.2s;
+    transform: scale(1.1);
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+#panel4 {
+    text-align: center;
+    display: none;
+}
+
+#archive3 {
+    font-size: 15px;
+}
+
+#personalRecordsBtn {
+    display: block;
+    margin-top: 30px;
+    background-color: rgb(53, 0, 0);
+    color: red;
+    border: 1px solid red;
+    padding: 10px 20px;
+    width: 700px;
+    text-align: left;
+}
+#personalRecordsBtn:hover {
+    cursor: pointer;
+    background-color: rgb(68, 1, 1);
+    transition: 0.2s;
+}
+
+#personalRecordsT {
+    display: none;
+}
+
+#hidden {
+    visibility: hidden;
+}
+
+#messageHistoryBtn {
+    display: block;
+    margin-top: 30px;
+    background-color: rgb(53, 0, 0);
+    color: red;
+    border: 1px solid red;
+    padding: 10px 20px;
+    width: 700px;
+    text-align: left;
+}
+
+#messageHistoryBtn:hover {
+    cursor: pointer;
+    background-color: rgb(68, 1, 1);
+    transition: 0.2s;
+}
+
+#messageHistoryT {
+    display: none;
+}
+
+#systemBtn {
+    display: block;
+    margin-top: 30px;
+    background-color: rgb(53, 0, 0);
+    color: red;
+    border: 1px solid red;
+    padding: 10px 20px;
+    width: 700px;
+    text-align: left;
+}
+
+#systemBtn:hover {
+    cursor: pointer;
+    background-color: rgb(68, 1, 1);
+    transition: 0.2s;
+}
+
+#systemT {
+    display: none;
+}
